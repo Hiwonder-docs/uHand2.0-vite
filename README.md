@@ -30,7 +30,7 @@ The build artifacts under `projects/` are committed to the repository. Open
 The GitHub Pages direct URL is:
 
 ```text
-https://hiwonder-docs.github.io/uHand2.0-vite/projects/uhandV2/en/latest/
+https://hiwonder-docs.github.io/uhandV2-vite/projects/uhandV2/en/latest/
 ```
 
 The public-facing URL (via the baota Nginx reverse proxy) is:
